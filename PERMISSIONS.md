@@ -6,7 +6,7 @@
 
 ## 中文
 
-SwapCap **仅需一项系统控制权限**即可在本地实时拦截并转换全局键盘按键、修饰键、媒体音量键及 Caps Lock 双向映射（**无需**额外申请「输入监控 / Input Monitoring」权限，也无需安装任何内核或虚拟驱动）。
+SwapCap **仅需一项系统控制权限**即可在本地实时拦截并转换全局键盘按键、修饰键、媒体音量键及 Caps Lock 双向映射（无需安装任何内核扩展或虚拟 HID 驱动）。
 
 在授予该权限前，你仍可正常打开主设置窗口浏览预设、配置映射规则并在窗口内预览测试按键；完成授权后约 1 秒内全局映射会自动生效，无需重启应用。
 
@@ -55,7 +55,7 @@ Apple 在 macOS 27.3 中将效率与改键工具所需的系统控制权限独�
 
 ## English
 
-SwapCap requires **only one system control permission** to intercept and remap keyboard keys, modifiers, media/volume keys, and bidirectional Caps Lock in real time locally on your Mac—**no Input Monitoring permission** and no virtual kernel drivers are required.
+SwapCap requires **only one system control permission** to intercept and remap keyboard keys, modifiers, media/volume keys, and bidirectional Caps Lock in real time locally on your Mac—no virtual kernel or HID drivers are required.
 
 Before granting this permission, you can still open the Settings window to browse presets, configure rules, and preview key presses inside the window; once granted, global remapping activates automatically within ~1 second without restarting the app.
 
